@@ -1,6 +1,10 @@
 {
     "name": "pushinbr/pam-native-sensors",
     "description": "Motion sensors for PAM Native: one-shot reads and throttled watches of the accelerometer, gyroscope, magnetometer and rotation vector.",
+    "homepage": "https://pamphp.com/native/location-and-sensors/",
+    "support": {
+        "docs": "https://pamphp.com/native/location-and-sensors/"
+    },
     "type": "pam-native-plugin",
     "license": "Apache-2.0",
     "keywords": [
